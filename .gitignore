@@ -1,0 +1,41 @@
+.venv
+
+*.db
+
+*.csv
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# SQLite database
+*.db
+*.sqlite3
+
+# Environment variables
+.env
+
+# macOS / Windows system files
+.DS_Store
+Thumbs.db
+
+# Jupyter / IPython
+.ipynb_checkpoints
+
+# Logs or temporary files
+*.log
+*.tmp
+*.bak
+
+# CSV exports (optional)
+expenses_report.csv
+
